@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abhishek Bawane — Data Analyst & Control Automation Engineer. Expert in Power BI, SQL, Python, and business intelligence dashboards." />
+  <meta name="keywords" content="Data Analyst, Power BI, SQL, Python, Dashboard, Business Intelligence, Maharashtra" />
+  <meta name="author" content="Abhishek Bawane" />
+  <meta property="og:title" content="Abhishek Bawane | Data Analyst" />
+  <meta property="og:description" content="Turning engineering data into business intelligence." />
+  <title>Abhishek Bawane | Data Analyst</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS Animate on Scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ─── LOADING SCREEN ─── -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">AB</div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <span class="loader-text">Loading Portfolio...</span>
+  </div>
+</div>
+
+<!-- ─── PARTICLES BACKGROUND ─── -->
+<div id="particles-js"></div>
+
+<!-- ─── NAVBAR ─── -->
+<nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">
+      <span class="brand-text">AB<span class="brand-dot">.</span></span>
+    </a>
+    <div class="d-flex align-items-center gap-3 ms-auto">
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+    </div>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certifications">Certs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn-resume" href="resume.pdf" download>
+            <i class="fas fa-download me-1"></i> Resume
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center min-vh-100 py-5">
+      <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-duration="1000">
+        <div class="hero-badge">👋 Available for hire</div>
+        <h1 class="hero-name">Abhishek<br /><span class="name-highlight">Bawane</span></h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span id="typed-text" class="typed-accent"></span>
+        </div>
+        <p class="hero-desc">
+          Transforming complex business data into actionable intelligence.
+          Results-driven Data Analyst skilled in Power BI, SQL, Python, and Excel for dashboard development and data visualization.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-target="1.5">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Years Exp</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="3">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="10">0</span><span class="stat-unit">+</span>
+            <span class="stat-label">Skills</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary-hero">
+            View Projects <i class="fas fa-arrow-right ms-2"></i>
+          </a>
+          <a href="resume.pdf" download class="btn-secondary-hero">
+            <i class="fas fa-download me-2"></i> Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/abhibaw" target="_blank" rel="noopener" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com/in/abhishekbawane" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="mailto:abhishekbawane04@gmail.com" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6 d-flex justify-content-center justify-content-lg-end" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+        <div class="hero-image-wrap">
+          <div class="image-ring ring-1"></div>
+          <div class="image-ring ring-2"></div>
+          <div class="hero-img-container">
+            <!-- Replace src with your actual photo -->
+            <img src="AB.png" alt="Abhishek Bawane" class="hero-img" id="profileImg" />
+          </div>
+          <div class="hero-badge-float badge-top">
+            <i class="fas fa-chart-bar"></i> Power BI Expert
+          </div>
+          <div class="hero-badge-float badge-bottom">
+            <i class="fas fa-database"></i> SQL & Python
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-dot"></div></div>
+      <span>Scroll Down</span>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT ─── -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">01. About Me</span>
+      <h2 class="section-title">Engineering Meets <span class="text-accent">Data Science</span></h2>
+    </div>
+    <div class="row align-items-center g-5 mt-2">
+      <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
+        <div class="about-card glass-card">
+          <div class="about-img-wrap">
+            <img src="AB.png" alt="About Abhishek" class="about-img" />
+          </div>
+          <div class="about-info-grid">
+            <div class="info-chip"><i class="fas fa-map-marker-alt"></i> Maharashtra, India</div>
+            <div class="info-chip"><i class="fas fa-briefcase"></i> Open to Work</div>
+            <div class="info-chip"><i class="fas fa-graduation-cap"></i> B.E. Engineering</div>
+            <div class="info-chip"><i class="fas fa-language"></i> EN • HI • MR</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+        <h3 class="about-heading">From Control Panels to <span class="text-accent">Data Pipelines</span></h3>
+        <p class="about-text">
+          My journey is unconventional — I began as a <strong>Control & Automation Engineer</strong>, designing P&ID diagrams, IO Lists, and system architectures for water treatment and irrigation automation projects at Siddhi Consulting Engineers.
+        </p>
+        <p class="about-text">
+          But I quickly realised my passion was in the data — in the signals, the trends, the stories hidden inside the instrumentation logs. That curiosity drove me to master <strong>Python, SQL, Power BI, and Excel</strong>, transforming engineering datasets into business intelligence dashboards.
+        </p>
+        <p class="about-text">
+          Today, I bring a rare advantage: <strong>domain expertise in industrial systems + full data analytics capability</strong>. I don't just clean data — I understand what the data physically means.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Water Treatment Plant instrumentation analytics</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>500+ process signals analysed for efficiency optimization</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Interactive Power BI dashboards with 15+ DAX measures</span>
+          </div>
+          <div class="highlight-item">
+            <i class="fas fa-check-circle"></i>
+            <span>Currently exploring Machine Learning & predictive analytics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── SKILLS ─── -->
+<section id="skills" class="section-pad section-alt">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">02. Skills</span>
+      <h2 class="section-title">Technical <span class="text-accent">Arsenal</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+
+      <!-- Data & BI -->
+      <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+        <div class="skill-group glass-card">
+          <h4 class="skill-group-title"><i class="fas fa-chart-pie text-accent me-2"></i>Data & BI</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Power BI</span><span class="skill-pct">88%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>SQL (MySQL / PostgreSQL)</span><span class="skill-pct">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Microsoft Excel</span><span class="skill-pct">90%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Tableau</span><span class="skill-pct">72%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="72"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>DAX & Power Query</span><span class="skill-pct">82%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Programming -->
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+        <div class="skill-group glass-card">
+          <h4 class="skill-group-title"><i class="fas fa-code text-accent me-2"></i>Programming</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Python</span><span class="skill-pct">80%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Pandas & NumPy</span><span class="skill-pct">78%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="78"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Matplotlib & Seaborn</span><span class="skill-pct">75%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>Machine Learning (Basics)</span><span class="skill-pct">55%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="55"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-info"><span>EDA & Data Cleaning</span><span class="skill-pct">85%</span></div>
+              <div class="skill-track"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Engineering Domain -->
+      <!-- <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+        <div class="skill-group glass-card">
+          <h4 class="skill-group-title"><i class="fas fa-industry text-accent me-2"></i>Engineering Domain</h4>
+          <div class="skill-cards-mini">
+            <span class="skill-tag">P&ID Design</span>
+            <span class="skill-tag">IO List Preparation</span>
+            <span class="skill-tag">Instrumentation</span>
+            <span class="skill-tag">Control Panels</span>
+            <span class="skill-tag">SCADA Systems</span>
+            <span class="skill-tag">DCS/ESD Systems</span>
+            <span class="skill-tag">System Architecture</span>
+            <span class="skill-tag">Automation Systems</span>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Core Competencies -->
+      <div class="col-lg-6" data-aos="fade-left" data-aos-delay="250">
+        <div class="skill-group glass-card">
+          <h4 class="skill-group-title"><i class="fas fa-brain text-accent me-2"></i>Core Competencies</h4>
+          <div class="skill-cards-mini">
+            <span class="skill-tag">Dashboard Design</span>
+            <span class="skill-tag">ETL Pipelines</span>
+            <span class="skill-tag">Data Modeling</span>
+            <span class="skill-tag">KPI Development</span>
+            <span class="skill-tag">Statistical Analysis</span>
+            <span class="skill-tag">Data Governance</span>
+            <span class="skill-tag">Data Storytelling</span>
+            <span class="skill-tag">Root Cause Analysis</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── PROJECTS ─── -->
+<section id="projects" class="section-pad">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">03. Projects</span>
+      <h2 class="section-title">Featured <span class="text-accent">Work</span></h2>
+    </div>
+
+    <div class="row g-4 mt-3">
+
+      <!-- Project 1 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="project-card glass-card">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #e50914 0%, #221f1f 100%);">
+              <i class="fas fa-play-circle project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/abhibaw/netflix-insights-dashboard/tree/main/Netflix-Insights-Dashboard" target="_blank" rel="noopener" class="overlay-btn">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="#" class="overlay-btn">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-category">Power BI Dashboard</div>
+            <h4 class="project-title">Netflix Data Analysis Dashboard</h4>
+            <p class="project-desc">Interactive Power BI dashboard analyzing 8,000+ Netflix titles across genres, ratings, and country-wise content distribution with 15+ DAX measures.</p>
+            <ul class="project-features">
+              <li><i class="fas fa-caret-right"></i> Top Genres Analysis</li>
+              <li><i class="fas fa-caret-right"></i> Ratings Distribution</li>
+              <li><i class="fas fa-caret-right"></i> Country-wise Content Map</li>
+            </ul>
+            <div class="project-stack">
+              <span class="stack-tag">Power BI</span>
+              <span class="stack-tag">DAX</span>
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">Power Query</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/abhibaw/" target="_blank" rel="noopener" class="proj-btn proj-btn-outline">
+              <i class="fab fa-github me-1"></i> Code
+            </a>
+            <a href="#" class="proj-btn proj-btn-filled">
+              Live Demo <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="project-card glass-card featured-project">
+          <div class="featured-badge"><i class="fas fa-star me-1"></i> Featured</div>
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #00d4ff20 0%, #0a4060 100%);">
+              <i class="fas fa-industry project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/abhibaw" target="_blank" rel="noopener" class="overlay-btn">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="#" class="overlay-btn">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-category">Industrial Analytics</div>
+            <h4 class="project-title">Water Treatment Plant IO Analysis</h4>
+            <p class="project-desc">End-to-end analytics on 500+ process signals from Water Treatment Plant instrumentation — signal classification, alarm monitoring, and DCS/ESD segregation.</p>
+            <ul class="project-features">
+              <li><i class="fas fa-caret-right"></i> Signal Type Analysis (AI/DI/DO)</li>
+              <li><i class="fas fa-caret-right"></i> Alarm Monitoring Dashboard</li>
+              <li><i class="fas fa-caret-right"></i> DCS/ESD Segregation Report</li>
+            </ul>
+            <div class="project-stack">
+              <span class="stack-tag">SQL</span>
+              <span class="stack-tag">Power BI</span>
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Pandas</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/abhibaw" target="_blank" rel="noopener" class="proj-btn proj-btn-outline">
+              <i class="fab fa-github me-1"></i> Code
+            </a>
+            <a href="#" class="proj-btn proj-btn-filled">
+              Live Demo <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="project-card glass-card">
+          <div class="project-img-wrap">
+            <div class="project-img-placeholder" style="background: linear-gradient(135deg, #10b981 0%, #064e3b 100%);">
+              <i class="fas fa-chart-line project-icon"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/abhibaw/classicmodels-sales-dashboard" target="_blank" rel="noopener" class="overlay-btn">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="#" class="overlay-btn">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-category">Business Analytics</div>
+            <h4 class="project-title">Sales Data Analysis & EDA</h4>
+            <p class="project-desc">Full exploratory data analysis on 100,000+ sales records. Revealed that top 20% of customers drive ~60% of revenue through Pareto analysis.</p>
+            <ul class="project-features">
+              <li><i class="fas fa-caret-right"></i> Revenue & Trend Analysis</li>
+              <li><i class="fas fa-caret-right"></i> Customer Segmentation</li>
+              <li><i class="fas fa-caret-right"></i> Monthly EDA Report</li>
+            </ul>
+            <div class="project-stack">
+              <span class="stack-tag">Python</span>
+              <span class="stack-tag">Pandas</span>
+              <span class="stack-tag">Matplotlib</span>
+              <span class="stack-tag">MySQL</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/abhibaw/classicmodels-sales-dashboard" target="_blank" rel="noopener" class="proj-btn proj-btn-outline">
+              <i class="fab fa-github me-1"></i> Code
+            </a>
+            <a href="#" class="proj-btn proj-btn-filled">
+              Live Demo <i class="fas fa-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-5" data-aos="fade-up">
+      <a href="https://github.com/abhibaw" target="_blank" rel="noopener" class="btn-see-more">
+        <i class="fab fa-github me-2"></i> View All Projects on GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── EXPERIENCE ─── -->
+<section id="experience" class="section-pad section-alt">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">04. Experience</span>
+      <h2 class="section-title">Professional <span class="text-accent">Journey</span></h2>
+    </div>
+
+    <div class="timeline mt-5">
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="100">
+        <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+        <div class="timeline-card glass-card">
+          <div class="timeline-header">
+            <div>
+              <h4 class="tl-title">Data Analyst & Instrumentation Engineer</h4>
+              <span class="tl-company"><i class="fas fa-building me-1"></i> Ujwal Systems (Siddhi Consulting Engineers Pvt. Ltd.)</span>
+            </div>
+            <span class="tl-date">Jun 2024 – Present</span>
+          </div>
+          <div class="tl-location"><i class="fas fa-map-marker-alt me-1"></i> Pune, Maharashtra</div>
+          <ul class="tl-bullets">
+            <li>Reduced data inconsistencies by ~20% by standardising 1,000+ instrumentation records through systematic data governance using Excel and Python.</li>
+            <li>Built automated Excel-based reporting pipelines for project tracking, saving 3+ hours/week for the engineering team.</li>
+            <li>Analysed 500+ process signals (AI, DI, DO) using statistical methods to identify performance trends, improving system efficiency by 10–15%.</li>
+            <li>Designed and developed P&ID diagrams, IO Lists, and Instrument Lists for water treatment and irrigation automation projects.</li>
+          </ul>
+          <div class="tl-stack">
+            <span class="stack-tag">Python</span><span class="stack-tag">SQL</span><span class="stack-tag">Power BI</span>
+            <span class="stack-tag">Excel</span><span class="stack-tag">Instrumentation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="200">
+        <div class="timeline-dot"><i class="fas fa-code"></i></div>
+        <div class="timeline-card glass-card">
+          <div class="timeline-header">
+            <div>
+              <h4 class="tl-title">Data Analytics Projects (Portfolio)</h4>
+              <span class="tl-company"><i class="fas fa-laptop me-1"></i> Self-Directed / Freelance</span>
+            </div>
+            <span class="tl-date">Jan 2024 – Present</span>
+          </div>
+          <div class="tl-location"><i class="fas fa-globe me-1"></i> Remote | GitHub Portfolio</div>
+          <ul class="tl-bullets">
+            <li>Built 3 end-to-end data analytics projects covering business intelligence, industrial analytics, and sales insights.</li>
+            <li>Developed interactive Power BI dashboards with 15+ DAX measures analysing 8,000+ Netflix titles.</li>
+            <li>Implemented customer segmentation analysis on 3,900 records using Python and PostgreSQL, uncovering key revenue drivers.</li>
+          </ul>
+          <div class="tl-stack">
+            <span class="stack-tag">Power BI</span><span class="stack-tag">Python</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">DAX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+        <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+        <div class="timeline-card glass-card">
+          <div class="timeline-header">
+            <div>
+              <h4 class="tl-title">Bachelor of Engineering</h4>
+              <span class="tl-company"><i class="fas fa-university me-1"></i> Sant Gadge Baba Amravati University</span>
+            </div>
+            <span class="tl-date">2020 – 2024</span>
+          </div>
+          <div class="tl-location"><i class="fas fa-map-marker-alt me-1"></i> Amravati, Maharashtra</div>
+          <ul class="tl-bullets">
+            <li>First Class Honours in Control & Instrumentation Engineering.</li>
+            <li>Final year project on automation systems and data analytics for industrial processes.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── CERTIFICATIONS ─── -->
+<section id="certifications" class="section-pad">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">05. Certifications</span>
+      <h2 class="section-title">Learning &amp; <span class="text-accent">Credentials</span></h2>
+    </div>
+    <div class="row g-4 mt-3">
+
+      <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+        <div class="cert-card glass-card">
+          <div class="cert-icon" style="background: linear-gradient(135deg,#3b82f6,#1d4ed8);">
+            <i class="fab fa-python"></i>
+          </div>
+          <h5 class="cert-title">Master in Data Science & AI</h5>
+          <span class="cert-issuer">IT Vedant</span>
+          <span class="cert-status in-progress">In Progress</span>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="150">
+        <div class="cert-card glass-card">
+          <div class="cert-icon" style="background: linear-gradient(135deg,#f59e0b,#92400e);">
+            <i class="fas fa-database"></i>
+          </div>
+          <h5 class="cert-title">Data Analysis — SQL, Tableau, Power BI & Excel</h5>
+          <span class="cert-issuer">Udemy / Graeme Gordon</span>
+          <span class="cert-status completed">2025</span>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+        <div class="cert-card glass-card">
+          <div class="cert-icon" style="background: linear-gradient(135deg,#10b981,#064e3b);">
+            <i class="fas fa-code"></i>
+          </div>
+          <h5 class="cert-title">SQL (Basic) Certificate</h5>
+          <span class="cert-issuer">HackerRank</span>
+          <span class="cert-status completed">2024</span>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="250">
+        <div class="cert-card glass-card">
+          <div class="cert-icon" style="background: linear-gradient(135deg,#8b5cf6,#4c1d95);">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <h5 class="cert-title">Android Studio Workshop — Resource Person</h5>
+          <span class="cert-issuer">ISTE</span>
+          <span class="cert-status completed">2023</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact" class="section-pad section-alt">
+  <div class="container">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">06. Contact</span>
+      <h2 class="section-title">Let's <span class="text-accent">Connect</span></h2>
+    </div>
+    <div class="row g-5 mt-2 align-items-start">
+      <div class="col-lg-5" data-aos="fade-right" data-aos-delay="100">
+        <h3 class="contact-heading">Open to Data Analyst Opportunities</h3>
+        <p class="contact-desc">Whether you're looking for a full-time analyst, need a Power BI dashboard built, or want to discuss data strategy — I'd love to hear from you.</p>
+        <div class="contact-links">
+          <a href="mailto:abhishekbawane04@gmail.com" class="contact-link-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <span class="cl-label">Email</span>
+              <span class="cl-value">abhishekbawane04@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/abhishekbawane" target="_blank" rel="noopener" class="contact-link-item">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <span class="cl-label">LinkedIn</span>
+              <span class="cl-value">linkedin.com/in/abhishekbawane</span>
+            </div>
+          </a>
+          <a href="https://github.com/abhibaw/" target="_blank" rel="noopener" class="contact-link-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <span class="cl-label">GitHub</span>
+              <span class="cl-value">github.com/abhibaw</span>
+            </div>
+          </a>
+          <div class="contact-link-item no-hover">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <span class="cl-label">Location</span>
+              <span class="cl-value">Pune, Maharashtra, India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left" data-aos-delay="200">
+        <form class="contact-form glass-card" id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label-custom">Your Name</label>
+              <input type="text" class="form-input-custom" placeholder="John Doe" required />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label-custom">Email Address</label>
+              <input type="email" class="form-input-custom" placeholder="john@example.com" required />
+            </div>
+            <div class="col-12">
+              <label class="form-label-custom">Subject</label>
+              <input type="text" class="form-input-custom" placeholder="Data Analyst Role — Open to Work" required />
+            </div>
+            <div class="col-12">
+              <label class="form-label-custom">Message</label>
+              <textarea class="form-input-custom" rows="5" placeholder="Hi Abhishek, I came across your portfolio and..." required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn-submit">
+                <span class="btn-submit-text">Send Message <i class="fas fa-paper-plane ms-2"></i></span>
+                <span class="btn-submit-success d-none"><i class="fas fa-check me-2"></i> Sent!</span>
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">AB<span class="brand-dot">.</span></div>
+      <p class="footer-tagline">Turning data into decisions.</p>
+      <div class="footer-socials">
+        <a href="https://github.com/abhibaw/" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/abhishekbawane" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:abhishekbawane04@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">© 2025 Abhishek Bawane. Designed &amp; built by Abhishek.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
